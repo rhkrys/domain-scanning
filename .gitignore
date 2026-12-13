@@ -2,3 +2,4 @@ node_modules/
 previews/
 .env
 *.log
+dist/
