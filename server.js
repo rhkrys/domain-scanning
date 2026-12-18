@@ -41,6 +41,7 @@ export function createApp({
   const limiterReady = apiLimiter ? Promise.resolve(apiLimiter) : createApiLimiter(config);
   const storeReady = store ? Promise.resolve(store) : createStore(config);
   const app = express();
+  app.disable('x-powered-by');
 
   // CORS for the JSON API only. Allowed browser origins come from config;
   // calls with no Origin (server to server) are not affected.

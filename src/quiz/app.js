@@ -47,6 +47,7 @@ export function createQuizApp({
   const limiterReady = limiter ? Promise.resolve(limiter) : createQuizLimiter(config);
   const storeReady = store ? Promise.resolve(store) : createQuizStore(config);
   const app = express();
+  app.disable('x-powered-by');
 
   app.use('/api/quiz', (req, res, next) => {
     const origin = req.headers.origin;
