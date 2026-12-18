@@ -15,7 +15,7 @@
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.1156.0",
     "@aws-sdk/client-sesv2": "^3.1081.0",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "nodemailer": "^9.0.3",
     "serverless-http": "^3.2.0"
   }
