@@ -3,6 +3,9 @@
 # the same names, as the live site, then clears the staging cache. Never
 # touches the live bucket or distribution.
 #
+# Routing and security headers live in template-staging.yaml. When that file
+# changes, update the techinpeace-staging stack before running this.
+#
 # Usage: AWS_PROFILE=svc-ai-cowork-mcp ./deploy/staging.sh
 set -euo pipefail
 
@@ -27,6 +30,9 @@ put() { # put <local file> <key> <content type> [cache-control]
   echo "  $2"
 }
 
+echo "==> Building the blog, quiz page and sitemap"
+node scripts/build-site.mjs
+
 echo "==> Uploading to s3://${BUCKET}"
 # Scan page lives at /scan; the rest keep their names.
 put public/index.html scan.html "text/html; charset=utf-8"
@@ -38,6 +44,11 @@ put public/accordion.css accordion.css "text/css; charset=utf-8"
 put public/popup.js popup.js "application/javascript"
 put public/wisp-quiz.js wisp-quiz.js "application/javascript"
 put public/wisp-quiz.css wisp-quiz.css "text/css; charset=utf-8"
+for f in public/vendor/*.js; do put "$f" "vendor/$(basename "$f")" "application/javascript" "public, max-age=86400"; done
+put build/quiz.html quiz.html "text/html; charset=utf-8"
+put build/sitemap.xml sitemap.xml "application/xml"
+put build/robots.txt robots.txt "text/plain; charset=utf-8"
+for f in build/blog/*.html; do put "$f" "blog/$(basename "$f")" "text/html; charset=utf-8"; done
 for f in public/*.svg public/*.png public/*.jpg public/*.webp public/*.ico; do
   [ -e "$f" ] || continue
   case "$f" in *.svg) ct="image/svg+xml";; *.png) ct="image/png";; *.jpg) ct="image/jpeg";; *.webp) ct="image/webp";; *.ico) ct="image/x-icon";; esac
