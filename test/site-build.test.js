@@ -64,14 +64,21 @@ test('staging routes the new pages and allows Tally', () => {
   assert.equal(go('/blog/'), '/blog/index.html');
   assert.equal(go('/blog/sftp-vs-ftp'), '/blog/sftp-vs-ftp.html');
   assert.equal(go('/quiz'), '/quiz.html');
-  assert.equal(go('/wisp'), '/wisp.html');
   assert.equal(go('/app.js'), '/app.js');
   assert.match(t, /script-src [^;]*https:\/\/tally\.so/);
   assert.match(t, /frame-src [^;]*https:\/\/tally\.so/);
 });
 
+test('WISP stays on wisp.techinpeace.com and out of staging', () => {
+  assert.doesNotMatch(read('deploy/aws-static/template-staging.yaml'), /wisp\.html|wisp-quiz/);
+  assert.match(read('deploy/staging.sh'), /landing\/wisp\*\) continue/);
+  assert.doesNotMatch(read('deploy/staging.sh'), /put public\/wisp/);
+  const pages = fs.readdirSync(new URL('../landing', import.meta.url)).filter((n) => n.endsWith('.html') && !n.startsWith('wisp')).map((n) => `landing/${n}`);
+  for (const f of [...pages, 'public/index.html', 'templates/layout.html']) assert.doesNotMatch(read(f), /href="\/wisp/, f);
+});
+
 test('pages load scripts only from our site, Calendly or Tally', () => {
-  for (const f of fs.readdirSync(new URL('../landing', import.meta.url)).filter((n) => n.endsWith('.html'))) {
+  for (const f of fs.readdirSync(new URL('../landing', import.meta.url)).filter((n) => n.endsWith('.html') && !n.startsWith('wisp'))) {
     for (const [, src] of read(`landing/${f}`).matchAll(/<script[^>]*\ssrc="([^"]+)"/g)) assert.match(src, /^(\/(?!\/)|https:\/\/assets\.calendly\.com\/)/, `${f}: ${src}`);
   }
 });
