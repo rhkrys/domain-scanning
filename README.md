@@ -46,6 +46,16 @@ onto Amazon SES via the existing `SMTP_*` variables. Full instructions,
 including SES setup, custom domains and costs:
 [`deploy/aws/DEPLOY.md`](./deploy/aws/DEPLOY.md).
 
+## Blog and quiz
+
+- Posts are written in Sanity (project `r4sey3al`, dataset `production`). The
+  dataset is public, so keep client details out of posts.
+- `npm run content:pull` saves published posts to `content/blog/`. Drafts are
+  never pulled. Review the diff before you commit it.
+- The quiz is a Tally form. Its id is `tallyFormId` in `content/site.json`.
+- `node scripts/build-site.mjs` builds the blog, quiz and sitemap into `build/`.
+- Pull requests merge into `staging-redesign`. Merging does not deploy.
+
 ## Tests
 
 ```bash
