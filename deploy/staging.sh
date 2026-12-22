@@ -42,8 +42,6 @@ put public/config.js config.js "application/javascript"
 put public/accordion.js accordion.js "application/javascript"
 put public/accordion.css accordion.css "text/css; charset=utf-8"
 put public/popup.js popup.js "application/javascript"
-put public/wisp-quiz.js wisp-quiz.js "application/javascript"
-put public/wisp-quiz.css wisp-quiz.css "text/css; charset=utf-8"
 for f in public/vendor/*.js; do put "$f" "vendor/$(basename "$f")" "application/javascript" "public, max-age=86400"; done
 put build/quiz.html quiz.html "text/html; charset=utf-8"
 put build/sitemap.xml sitemap.xml "application/xml"
@@ -54,7 +52,8 @@ for f in public/*.svg public/*.png public/*.jpg public/*.webp public/*.ico; do
   case "$f" in *.svg) ct="image/svg+xml";; *.png) ct="image/png";; *.jpg) ct="image/jpeg";; *.webp) ct="image/webp";; *.ico) ct="image/x-icon";; esac
   put "$f" "$(basename "$f")" "$ct" "public, max-age=86400"
 done
-for f in landing/*.html; do put "$f" "$(basename "$f")" "text/html; charset=utf-8"; done
+# WISP lives only at wisp.techinpeace.com, so its pages are never uploaded here.
+for f in landing/*.html; do case "$f" in landing/wisp*) continue;; esac; put "$f" "$(basename "$f")" "text/html; charset=utf-8"; done
 for f in landing/*.png landing/*.svg landing/*.jpg landing/*.webp; do
   [ -e "$f" ] || continue
   case "$f" in *.svg) ct="image/svg+xml";; *.png) ct="image/png";; *.jpg) ct="image/jpeg";; *.webp) ct="image/webp";; esac

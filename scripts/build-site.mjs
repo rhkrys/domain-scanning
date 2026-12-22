@@ -99,7 +99,7 @@ ${body}
   });
 }
 
-const PAGES = ['/', '/scan', '/mac-support', '/workshops', '/about', '/wisp', '/quiz', '/blog', '/privacy'];
+const PAGES = ['/', '/scan', '/mac-support', '/workshops', '/about', '/quiz', '/blog', '/privacy'];
 export function renderSitemap(posts) {
   const urls = [...PAGES.map((p) => [p, null]), ...posts.map((p) => [`/blog/${p.slug.current}`, (p.updatedAt || p.publishedAt).slice(0, 10)])];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
