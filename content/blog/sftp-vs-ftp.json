@@ -1,0 +1,1114 @@
+{
+  "_type": "post",
+  "title": "SFTP vs FTP: Which Should Your Small Business Use?",
+  "slug": {
+    "_type": "slug",
+    "current": "sftp-vs-ftp"
+  },
+  "metaDescription": "SFTP vs FTP in plain language: speed, ports, cybersecurity and free tools for Windows and Mac. Plus how to switch your website in about 15 minutes.",
+  "excerpt": "Your web host or developer sent you \"FTP details.\" Here is what they mean and which one to pick.",
+  "publishedAt": "2026-12-22T14:00:00Z",
+  "author": "Crystal Pugh",
+  "shortAnswer": [
+    {
+      "_type": "block",
+      "_key": "k142",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k143",
+          "text": "Short answer: use SFTP.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k144",
+          "text": " It does the same job as FTP, and it keeps your password and files private while they travel.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k146",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k145",
+          "_type": "link",
+          "href": "#how-to-switch-from-ftp-to-sftp-in-about-15-minutes"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k147",
+          "text": "The quick fix:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k148",
+          "text": " open your file app, change the protocol from FTP to SFTP, and change the port from 21 to 22. If it won't connect, ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k149",
+          "text": "follow the steps below",
+          "marks": [
+            "k145"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k150",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k001",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k002",
+          "text": "SFTP vs FTP at a glance",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "dataTable",
+      "_key": "k003",
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k004",
+          "cells": [
+            "What you care about",
+            "FTP",
+            "SFTP"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k005",
+          "cells": [
+            "Encrypts your password",
+            "No",
+            "Yes"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k006",
+          "cells": [
+            "Encrypts your files",
+            "No",
+            "Yes"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k007",
+          "cells": [
+            "Usual port",
+            "21, plus extra ports for files",
+            "22, one port"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k008",
+          "cells": [
+            "Speed",
+            "Slightly faster",
+            "Slightly slower, rarely noticeable"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k009",
+          "cells": [
+            "How you log in",
+            "Password, or no login at all",
+            "Password or SSH key"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k010",
+          "cells": [
+            "Best for",
+            "Public downloads",
+            "Websites, stores, client files"
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k011",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k012",
+          "text": "What is changing with FTP?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k013",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k014",
+          "text": "Web hosts are retiring plain FTP. If you got an email about it, you are not alone.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k016",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k015",
+          "_type": "link",
+          "href": "https://www.ionos.com/help/hosting/setting-up-and-managing-ftp-access/why-unencrypted-ftp-should-no-longer-be-used"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k017",
+          "text": "IONOS told its shared hosting customers that ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k018",
+          "text": "unencrypted FTP is being shut down",
+          "marks": [
+            "k015"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k019",
+          "text": " in favor of SFTP.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k021",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k020",
+          "_type": "link",
+          "href": "https://helpdesk.ip6net.net/hc/en-gb/articles/27744659044636-FTP-connections-must-use-FTPS-FTPES-from-Wednesday-10-June-2026"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k022",
+          "text": "Another host, IP6Net, set ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k023",
+          "text": "June 10, 2026",
+          "marks": [
+            "k020"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k024",
+          "text": " as the day it would stop taking plain FTP connections.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k026",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k025",
+          "_type": "link",
+          "href": "https://www.progress.com/blogs/how-to-replace-legacy-ftp-servers-without-disrupting-operations"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k027",
+          "text": "Public FTP servers fell from about 9.5 million in April 2024 to about 6 million in April 2026, ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k028",
+          "text": "according to Censys data",
+          "marks": [
+            "k025"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k029",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k030",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k031",
+          "text": "Your website stays online if your host turns FTP off. Only the file uploads that use FTP stop. Switching now means you pick the day.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k032",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k033",
+          "text": "What is FTP?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k034",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k035",
+          "text": "FTP stands for File Transfer Protocol. It moves files between your computer and a server, like your website host.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k036",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k037",
+          "text": "It dates back to the early 1970s, when the internet was a small research network. So it sends everything as readable text, including your username and password.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k038",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k039",
+          "text": "What is SFTP?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k040",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k041",
+          "text": "SFTP stands for SSH File Transfer Protocol. Many people call it Secure File Transfer Protocol.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k042",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k043",
+          "text": "You still upload, download, rename and delete files. The difference is that it all happens inside an encrypted connection. It isn't FTP with a lock added. It is a separate tool that does the same job.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k044",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k045",
+          "text": "What about FTPS?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k046",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k047",
+          "text": "FTPS is the older FTP wrapped in TLS, the same encryption your browser uses. It usually runs on port 21 or 990.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k048",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k049",
+          "text": "Both SFTP and FTPS are encrypted. If your host offers both, SFTP is usually simpler because it needs one port. If your host only offers FTPS, that is a good choice too. When someone says \"secure FTP,\" ask which one they mean.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k050",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k051",
+          "text": "How to switch from FTP to SFTP in about 15 minutes",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k052",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k053",
+          "text": "Log in to your web host.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k054",
+          "text": " Find the section called SFTP, SSH or FTP Accounts.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k055",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k056",
+          "text": "Turn on SFTP or SSH access.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k057",
+          "text": " Some hosts have it on already. Others ask you to switch it on, and a few only include it on certain plans.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k058",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k059",
+          "text": "Copy four things:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k060",
+          "text": " host name, username, password or SSH key, and port. The port is usually 22.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k061",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k062",
+          "text": "Open your file app.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k063",
+          "text": " In FileZilla, go to File, then Site Manager. Set Protocol to SFTP.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k064",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k065",
+          "text": "Paste your details and connect.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k066",
+          "text": " The first time, you will see a server fingerprint. Match it to the one your host lists, then accept.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k067",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k068",
+          "text": "Check what else uses FTP.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k069",
+          "text": " Look at backup plugins, site builders, and any scanner or camera that saves files to your server.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k070",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k071",
+          "text": "Turn off the old FTP accounts",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k072",
+          "text": " once SFTP works.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k073",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k074",
+          "text": "Save the new login in your password manager,",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k075",
+          "text": " not in an email.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "callToAction",
+      "_key": "k076",
+      "text": [
+        {
+          "_type": "block",
+          "_key": "k077",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k078",
+              "text": "How ready is the rest of your website?",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k079",
+              "text": " Ten quick questions, about 3 minutes, and a clear next step at the end.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "buttonLabel": "Take the website owner quiz",
+      "buttonUrl": "/quiz"
+    },
+    {
+      "_type": "block",
+      "_key": "k080",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k081",
+          "text": "Best free SFTP apps for Windows and Mac",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k082",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k083",
+          "text": "WinSCP (Windows):",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k084",
+          "text": " built for SFTP, and it can sync a folder to your server.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k086",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k085",
+          "_type": "link",
+          "href": "https://filezilla-project.org"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k087",
+          "text": "FileZilla (Windows and Mac):",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k088",
+          "text": " the popular pick. Download it only from ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k089",
+          "text": "filezilla-project.org",
+          "marks": [
+            "k085"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k090",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k091",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k092",
+          "text": "Cyberduck (Windows and Mac):",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k093",
+          "text": " simple, and it connects to cloud storage too.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k094",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k095",
+          "text": "Already using one of these? Keep it. You only change the protocol and the port.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k096",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k097",
+          "text": "When is plain FTP still OK?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k098",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k099",
+          "text": "For a business, rarely. It works for a public download library with nothing private on it. It can also work for an old scanner or camera that only speaks FTP and stays on your office network. If a password is involved, choose SFTP.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k100",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k101",
+          "text": "Your 5-point file access checklist",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k102",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k103",
+          "text": "My website connection uses SFTP",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k104",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k105",
+          "text": "Old FTP accounts are turned off",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k106",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k107",
+          "text": "Each person has their own login",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k108",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k109",
+          "text": "Logins live in a password manager",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k110",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k111",
+          "text": "Past contractors no longer have access",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k113",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_key": "k112",
+          "_type": "link",
+          "href": "/scan"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k114",
+          "text": "Want to see how the rest of your website is set up? ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k115",
+          "text": "Run the free domain and website scan",
+          "marks": [
+            "k112"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k116",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k117",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k118",
+          "text": "Frequently asked questions",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "faqList",
+      "_key": "k119",
+      "items": [
+        {
+          "_type": "faq",
+          "_key": "k120",
+          "question": "Is FTP secure?",
+          "answer": "No. Plain FTP sends your username, password and files as readable text. Use SFTP instead."
+        },
+        {
+          "_type": "faq",
+          "_key": "k121",
+          "question": "Is SFTP the same as FTP?",
+          "answer": "No. They do the same job, but SFTP is a separate protocol. It runs over SSH and encrypts everything."
+        },
+        {
+          "_type": "faq",
+          "_key": "k122",
+          "question": "What port does SFTP use?",
+          "answer": "Port 22 by default, the same port as SSH. Some shared hosts use a different one, like 2222. Plain FTP uses port 21."
+        },
+        {
+          "_type": "faq",
+          "_key": "k123",
+          "question": "Is SFTP slower than FTP?",
+          "answer": "A little, because of encryption. For normal website and store files, the difference is too small to notice."
+        },
+        {
+          "_type": "faq",
+          "_key": "k124",
+          "question": "What is the difference between SFTP and FTPS?",
+          "answer": "FTPS is FTP with TLS encryption, usually on port 21 or 990. SFTP runs over SSH, usually on port 22. Both encrypt your login and your files."
+        },
+        {
+          "_type": "faq",
+          "_key": "k125",
+          "question": "My web host is turning off FTP. What do I need to do?",
+          "answer": "Switch your file app to SFTP before the cutoff date. Then update anything else that still uses FTP, like a backup plugin or a site builder. If your host offers FTPS instead of SFTP, use that."
+        },
+        {
+          "_type": "faq",
+          "_key": "k126",
+          "question": "Why won't my FTP login work with SFTP?",
+          "answer": "SFTP often uses a different login. Many hosts use your main hosting username and want SSH access turned on first. Extra FTP accounts may not work with SFTP at all. Check your host's SFTP or SSH page."
+        },
+        {
+          "_type": "faq",
+          "_key": "k127",
+          "question": "Can I turn off FTP and still use SFTP?",
+          "answer": "On most hosts, yes. SFTP usually runs on SSH, not on the FTP server. Connect with SFTP once to confirm it works, then turn FTP off."
+        },
+        {
+          "_type": "faq",
+          "_key": "k128",
+          "question": "Will turning off FTP break my WordPress site?",
+          "answer": "Usually not. WordPress only needs FTP if FTP logins are saved in its wp-config.php file, or if a backup or update plugin connects over FTP. Check those two places first."
+        },
+        {
+          "_type": "faq",
+          "_key": "k129",
+          "question": "My security scan flagged FTP. What does that mean?",
+          "answer": "It means your server accepts passwords without encryption. You might see a line like \"accepting unencrypted credentials.\" The fix is to turn off plain FTP and use SFTP."
+        },
+        {
+          "_type": "faq",
+          "_key": "k130",
+          "question": "Can I use FileZilla for SFTP?",
+          "answer": "Yes. In Site Manager, set Protocol to SFTP and use the port your host lists, usually 22."
+        },
+        {
+          "_type": "faq",
+          "_key": "k131",
+          "question": "Do I need SFTP for WordPress or Shopify?",
+          "answer": "For WordPress, yes, if you or a developer upload files directly. Shopify does not use FTP. You manage files in its dashboard."
+        }
+      ]
+    },
+    {
+      "_type": "callToAction",
+      "_key": "k132",
+      "heading": "Want help with yours?",
+      "text": [
+        {
+          "_type": "block",
+          "_key": "k133",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k134",
+              "text": "Book a free 15-minute call. Bring your host's email and leave knowing your next step.",
+              "marks": []
+            }
+          ]
+        },
+        {
+          "_type": "block",
+          "_key": "k136",
+          "style": "normal",
+          "markDefs": [
+            {
+              "_key": "k135",
+              "_type": "link",
+              "href": "/#individuals"
+            }
+          ],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k137",
+              "text": "Prefer to handle it yourself? The ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k138",
+              "text": "Individual Plan",
+              "marks": [
+                "k135"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k139",
+              "text": " is ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k140",
+              "text": "$19/month",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k141",
+              "text": ". You get one plain-language fix each month, ready-made prompts, and workshop replays. Cancel anytime.",
+              "marks": []
+            }
+          ]
+        }
+      ],
+      "buttonLabel": "Book a free 15-minute call",
+      "buttonUrl": "https://calendly.com/cpconsulting/15min"
+    }
+  ]
+}

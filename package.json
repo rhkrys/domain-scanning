@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "test": "node --test"
+    "test": "node --test",
+    "build:site": "node scripts/build-site.mjs",
+    "content:pull": "node scripts/pull-sanity.mjs"
   },
   "engines": {
     "node": ">=20"

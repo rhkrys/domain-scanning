@@ -1,0 +1,35 @@
+{
+  "title": "How ready is your website?",
+  "intro": "Ten quick questions about the parts of your website that only you, the owner, can answer. It takes about 3 minutes.",
+  "answers": [
+    { "label": "Yes", "points": 10 },
+    { "label": "Partly", "points": 5 },
+    { "label": "No", "points": 0 },
+    { "label": "Not sure", "points": 0 }
+  ],
+  "questions": [
+    { "id": "domain-owner", "text": "Is your domain name registered in your business's name, with a login you can find today?", "fix": "Find your domain login and confirm the owner name and email are yours." },
+    { "id": "domain-renewal", "text": "Is your domain set to renew by itself, with a payment card that still works?", "fix": "Turn on auto-renew and update the card on file." },
+    { "id": "own-logins", "text": "Does each person who works on your website have their own login?", "fix": "Give each person their own login and stop sharing one." },
+    { "id": "two-step", "text": "Do your website, web host and domain accounts ask for a second step at sign-in, like a code on your phone?", "fix": "Turn on two-step sign-in, starting with your domain account." },
+    { "id": "past-access", "text": "Have you removed access for past staff and contractors?", "fix": "Review who can sign in and remove anyone who has moved on." },
+    { "id": "file-access", "text": "When someone uploads files to your site, do they use SFTP instead of plain FTP?", "fix": "Switch file uploads to SFTP. Our 15-minute guide shows you how.", "link": "/blog/sftp-vs-ftp" },
+    { "id": "updates", "text": "Is someone in charge of keeping your website software and plugins up to date?", "fix": "Pick one person and one day each month for updates." },
+    { "id": "backups", "text": "Do you have a backup of your website, and have you tested that it can be restored?", "fix": "Set a regular backup, then test one restore." },
+    { "id": "email", "text": "Is your domain set up so your emails reach inboxes and others can't send as you?", "fix": "Run the free scan. It checks your SPF, DKIM and DMARC settings.", "link": "/scan" },
+    { "id": "who-to-call", "text": "If your website went down this morning, would you know who to call?", "fix": "Write down who to call for your domain, your host and your website." }
+  ],
+  "results": [
+    { "min": 80, "max": 100, "heading": "You're in good shape", "text": "You know who holds the keys to your website. Run the free scan to check the technical side, then retake this quiz every six months.", "button": "Run the free scan", "url": "https://www.techinpeace.com/scan" },
+    { "min": 45, "max": 75, "heading": "You're almost there", "text": "The basics are in place, with a few gaps to close. Pick one question you didn't answer Yes to and fix it this week. Our $19/month Individual Plan sends you one plain-language fix every month.", "button": "See the Individual Plan", "url": "https://www.techinpeace.com/#individuals" },
+    { "min": 0, "max": 40, "heading": "A good time to make a plan", "text": "Many owners start here. You don't have to fix it all at once. Book a free 15-minute call and leave with your first three steps.", "button": "Book a free 15-minute call", "url": "https://calendly.com/cpconsulting/15min" }
+  ],
+  "contact": {
+    "when": "After the result is shown",
+    "optional": true,
+    "fields": ["First name", "Email"],
+    "newsletter": "Also send me the monthly Tech in Peace newsletter.",
+    "newsletterChecked": false,
+    "privacy": "/privacy#privacy"
+  }
+}
