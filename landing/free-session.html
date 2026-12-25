@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Free Email Security Check in 15 Minutes | Tech in Peace by CPI</title>
+<meta name="description" content="Book a free 15-minute cybersecurity check for your business email. We review SPF, DKIM and DMARC and you leave with your next step. No card needed.">
+<link rel="canonical" href="https://www.techinpeace.com/free-session">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.techinpeace.com/free-session">
+<meta property="og:title" content="Lock down your business email in 15 minutes. Free.">
+<meta property="og:description" content="A free email security check for small businesses, nonprofits and solo founders. All we ask is your feedback.">
+<meta property="og:image" content="https://www.techinpeace.com/logo-gold.png">
+<meta property="og:site_name" content="Tech in Peace by CPI">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo-gold.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Free email lockdown session. One page, one action: book the 15 Minute Chat. No top menu. Tokens from DESIGN.md. */
+  :root {
+    color-scheme: light;
+    --navy-900: #101f36; --navy-800: #142534; --navy-700: #1b3060; --navy-600: #203a7b; --navy-100: #e8eff7;
+    --gold-500: #b9822a; --gold-400: #e8ae5c; --gold-300: #f0c889; --gold-100: #faf3dd;
+    --paper: #f1f8fa; --ink: #0d1a26; --muted: #5d6b79; --border: #d9dee4; --white: #ffffff;
+    --radius: 2px; --shadow: 0 10px 30px rgba(20, 37, 52, .12);
+    --font: "Noto Sans", "Helvetica Neue", Arial, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--white); line-height: 1.6; font-size: 16.5px; padding-bottom: 84px; }
+  h1, h2, h3 { font-weight: 700; line-height: 1.04; letter-spacing: .01em; margin: 0; text-wrap: balance; text-transform: uppercase; }
+  p { margin: 0; }
+  a { color: var(--navy-600); }
+  a:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 2px solid var(--gold-400); outline-offset: 3px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding-inline: 20px; }
+  .btn { display: inline-block; padding: 15px 28px; border-radius: var(--radius); font-family: var(--font); font-weight: 700; font-size: 18px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border: none; cursor: pointer; background: linear-gradient(135deg, var(--gold-400), var(--gold-500)); color: var(--navy-900); text-align: center; }
+  .btn:hover { box-shadow: 0 8px 20px rgba(20,37,52,.25); }
+  .eyebrow { display: inline-block; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--navy-600); padding-bottom: 7px; border-bottom: 2px solid var(--gold-400); margin-bottom: 14px; }
+
+  /* Header: logo only, no menu */
+  header { background: var(--navy-800); border-bottom: 2px solid var(--gold-400); }
+  .bar { display: flex; align-items: center; gap: 12px; padding-block: 12px; }
+  .bar img { height: 38px; width: auto; display: block; }
+  .bar .name { color: var(--white); font-weight: 700; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; line-height: 1; }
+  .bar .by { display: block; color: var(--gold-400); font-size: 9.5px; letter-spacing: .24em; margin-top: 5px; }
+
+  /* Hero */
+  .hero { color: var(--white); padding-block: 52px 48px; background: radial-gradient(1000px 480px at 82% -10%, rgba(232,174,92,.16), transparent 60%), linear-gradient(160deg, var(--navy-900), var(--navy-800) 55%, var(--navy-700)); }
+  .hero .eyebrow { color: var(--gold-300); }
+  .hero h1 { font-size: clamp(40px, 9vw, 72px); margin-bottom: 18px; }
+  .hero h1 em { font-style: normal; color: var(--gold-300); }
+  .hero .sub { font-size: clamp(17px, 2.4vw, 20px); color: var(--navy-100); margin-bottom: 26px; }
+  .video { position: relative; aspect-ratio: 16 / 9; background: rgba(232,239,247,.08); border: 2px dashed rgba(240,200,137,.6); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; text-align: center; color: var(--gold-300); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 14px; margin-bottom: 26px; padding: 16px; }
+  .hero .btn { width: 100%; max-width: 420px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; padding: 0; list-style: none; font-size: 14px; color: rgba(232,239,247,.88); font-weight: 700; letter-spacing: .04em; }
+  .facts li { display: flex; align-items: center; gap: 8px; }
+  .facts li::before { content: ""; width: 7px; height: 7px; background: var(--gold-400); transform: rotate(45deg); }
+
+  /* Sections */
+  section.block { padding-block: 56px; }
+  section.alt { background: var(--paper); }
+  h2 { font-size: clamp(28px, 5vw, 40px); margin-bottom: 18px; color: var(--navy-800); }
+  h3 { font-size: 20px; color: var(--navy-800); margin: 30px 0 10px; }
+  .lead { font-size: 17.5px; }
+  .quotes { display: grid; gap: 16px; }
+  blockquote { margin: 0; background: var(--white); border: 1px solid var(--border); border-top: 3px solid var(--gold-400); border-radius: var(--radius); padding: 22px; }
+  blockquote p { font-size: 18px; color: var(--navy-800); }
+  blockquote cite { display: block; margin-top: 12px; font-style: normal; font-size: 14px; color: var(--muted); font-weight: 700; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 12px; }
+  ol.steps li { counter-increment: s; position: relative; padding: 14px 16px 14px 58px; background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); }
+  ol.steps li::before { content: counter(s); position: absolute; left: 14px; top: 12px; width: 30px; height: 30px; background: var(--navy-600); color: var(--white); font-weight: 700; display: flex; align-items: center; justify-content: center; border-radius: var(--radius); }
+  ul.checks { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  ul.checks li { padding-left: 30px; position: relative; }
+  ul.checks li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 12px; height: 7px; border-left: 3px solid var(--gold-500); border-bottom: 3px solid var(--gold-500); transform: rotate(-45deg); }
+  .callout { background: var(--gold-100); border-left: 3px solid var(--gold-400); padding: 16px 18px; margin-top: 26px; color: var(--navy-800); }
+  .center { text-align: center; margin-top: 30px; }
+
+  /* Booking */
+  #book .calendly-inline-widget { min-width: 300px; height: 720px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--white); }
+  #book .fallback { margin-top: 12px; font-size: 14.5px; color: var(--muted); }
+
+  /* FAQ */
+  details { border-bottom: 1px solid var(--border); padding: 16px 0; }
+  summary { font-weight: 700; color: var(--navy-800); cursor: pointer; font-size: 17px; }
+  details p { margin-top: 10px; }
+
+  /* About */
+  .about { display: grid; gap: 22px; align-items: center; }
+  .photo { aspect-ratio: 1; max-width: 220px; background: var(--navy-100); border: 2px dashed var(--border); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; text-align: center; padding: 10px; }
+  @media (min-width: 700px) { .about { grid-template-columns: 220px 1fr; } }
+
+  footer { background: var(--navy-900); border-top: 2px solid var(--gold-400); color: var(--navy-100); padding-block: 26px; font-size: 14px; }
+  footer a { color: var(--gold-300); }
+
+  /* Fixed bottom bar */
+  .sticky { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--navy-800); border-top: 2px solid var(--gold-400); padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; }
+  .sticky .btn { width: 100%; max-width: 420px; padding: 13px 20px; font-size: 17px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <img src="/logo-gold.png" alt="" width="38" height="38">
+    <span class="name">Tech in Peace<span class="by">by CPI</span></span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Free Email Lockdown Session</span>
+      <h1>Lock down your business email in 15 minutes. <em>Free.</em></h1>
+      <p class="sub">A free email security check for small businesses, nonprofits and solo founders. We're helping 500 companies lock down their domain. All we ask is your feedback.</p>
+      <!-- REPLACE with the recorded 45-second video embed. -->
+      <div class="video" role="img" aria-label="Video coming soon">Video coming soon</div>
+      <a class="btn" href="#book">Book my free session</a>
+      <ul class="facts">
+        <li>Jamf certified</li>
+        <li>10 years running nonprofit IT</li>
+        <li>Based in Brooklyn</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <span class="eyebrow">What clients say</span>
+      <div class="quotes">
+        <blockquote>
+          <p>"CPI is knowledgeable and, most importantly, responsive."</p>
+          <cite>Afua Felle, CEO, Bosuo Global</cite>
+        </blockquote>
+        <blockquote>
+          <p>"CPI took inventory of what systems we were already using."</p>
+          <cite>Adrienne Freeman, CEO, Produced by ANP</cite>
+        </blockquote>
+        <!-- ADD Rose's quote (FINY Diamonds) once she sends it. -->
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Three settings run your email</h2>
+      <p class="lead">They're called SPF, DKIM and DMARC. Together they tell inboxes your mail really comes from you. When one is missing, invoices can land in spam. And it's easier for someone to send mail under your name.</p>
+
+      <h3>Here's what happens when you say yes</h3>
+      <ol class="steps">
+        <li>Pick a time below. It's 15 minutes on Zoom.</li>
+        <li>Run your free scan at <a href="/scan">techinpeace.com/scan</a>. Or I'll run it before we meet.</li>
+        <li>We go through your results together, in plain words.</li>
+      </ol>
+
+      <h3>What you leave with</h3>
+      <ul class="checks">
+        <li>Your domain grade, from A to F</li>
+        <li>The one or two fixes that matter most</li>
+        <li>Who should make each fix: you, your web person or your email provider</li>
+      </ul>
+
+      <h3>What I ask in return</h3>
+      <p>Your honest feedback. That's it. No pitch, no card.</p>
+
+      <h3>Who this is for</h3>
+      <p>Owners, nonprofits and solo founders who don't have an IT person on call.</p>
+
+      <p class="callout"><b>I'll never ask for your passwords.</b> You stay in control of your accounts. I'll show you where to click.</p>
+
+      <p class="center"><a class="btn" href="#book">Book my free session</a></p>
+    </div>
+  </section>
+
+  <section class="block alt" id="book">
+    <div class="wrap">
+      <h2>Pick your 15 minutes</h2>
+      <p class="lead" style="margin-bottom:22px">Choose a time that works. You'll get a Zoom link by email.</p>
+      <div class="calendly-inline-widget" data-url="https://calendly.com/cpconsulting/15min?hide_gdpr_banner=1&amp;primary_color=203a7b"></div>
+      <p class="fallback">Calendar not loading? <a href="https://calendly.com/cpconsulting/15min">Open it in a new tab</a>.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <h2>Questions</h2>
+      <details><summary>Is it really free?</summary><p>Yes. We're helping 500 companies lock down their email, and your feedback is the only ask.</p></details>
+      <details><summary>What do I need?</summary><p>Your website address and the email you use for business. If you know who hosts your email, bring that too.</p></details>
+      <details><summary>Will you ask for my passwords?</summary><p>No. Never. You make any changes yourself, and I'll guide you.</p></details>
+      <details><summary>My web person handles this. Can they join?</summary><p>Yes. Add their email when you book, and they'll get the invite too.</p></details>
+      <details><summary>What happens after the call?</summary><p>You get short notes with your fixes. If you'd like help making them, just ask. If not, you're all set.</p></details>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap about">
+      <!-- REPLACE with a real photo of Crystal. -->
+      <div class="photo">Photo coming soon</div>
+      <div>
+        <span class="eyebrow">About Crystal</span>
+        <p class="lead">I'm Crystal Pugh, founder of CPI and Tech in Peace in Brooklyn. I spent ten years running IT for nonprofits, and now I help small teams set up their tech the right way. Confidence, not jargon.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Tech in Peace by CPI · <a href="/privacy#privacy">Privacy</a> · <a href="/privacy#terms">Terms</a></div>
+</footer>
+
+<div class="sticky"><a class="btn" href="#book">Book my free session</a></div>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>
