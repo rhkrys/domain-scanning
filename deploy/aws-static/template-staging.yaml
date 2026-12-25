@@ -65,7 +65,7 @@ Resources:
         Runtime: cloudfront-js-2.0
       FunctionCode: |
         var PAGES = { '/scan': '/scan.html', '/privacy': '/privacy.html', '/workshops': '/workshops.html',
-          '/mac-support': '/mac-support.html', '/about': '/about.html',
+          '/mac-support': '/mac-support.html', '/free-session': '/free-session.html', '/about': '/about.html',
           '/quiz': '/quiz.html', '/blog': '/blog/index.html' };
         function handler(event) {
           var request = event.request;
