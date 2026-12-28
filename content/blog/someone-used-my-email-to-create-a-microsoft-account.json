@@ -1,0 +1,852 @@
+{
+  "_type": "post",
+  "title": "Someone used my email to create a Microsoft account",
+  "slug": {
+    "_type": "slug",
+    "current": "someone-used-my-email-to-create-a-microsoft-account"
+  },
+  "metaDescription": "Someone made a Microsoft account with your Gmail? Here’s how to check, take it back, sign out every device and spot the Microsoft support scam.",
+  "excerpt": "A Microsoft account was made with your email, and you never signed up. Here’s why it happens and how to take it back in about 15 minutes.",
+  "publishedAt": "2026-12-28T20:00:00Z",
+  "author": "Crystal Pugh",
+  "shortAnswer": [
+    {
+      "_type": "block",
+      "_key": "m108",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m109",
+          "text": "Short answer: reset the password from your Gmail.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m110",
+          "text": " Microsoft sends its reset code to your email, so you hold the key. Then remove security info that isn’t yours, turn on two-step sign-in and sign out everywhere.",
+          "marks": []
+        }
+      ]
+    }
+  ],
+  "body": [
+    {
+      "_type": "block",
+      "_key": "m001",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m002",
+          "text": "A friend called me this week",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m003",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m004",
+          "text": "A Microsoft account had been made with her Gmail address. She never signed up for it. She wanted to know two things: why would anyone do that, and how does she shut it down?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m005",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m006",
+          "text": "If this has happened to you, you’re not alone, and you can fix it yourself in about 15 minutes.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m007",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m008",
+          "text": "Why would someone use your Gmail to make a Microsoft account?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m009",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m010",
+          "text": "Microsoft lets anyone use any email address as a login. Nobody has to break into anything. They just sign up.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m011",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m012",
+          "text": "Once they have a Microsoft account with your address, they can:",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m013",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m014",
+          "text": "Borrow your name.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m015",
+          "text": " Teams invites and OneDrive shares show your email, so your contacts trust them.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m016",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m017",
+          "text": "Send bait from trusted servers.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m018",
+          "text": " A OneDrive or SharePoint link comes from Microsoft itself, so spam filters often let it through.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m019",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m020",
+          "text": "Stay hidden.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m021",
+          "text": " The account isn’t tied to their real identity. If it gets shut down, they make another.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m022",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m023",
+          "text": "Use free tools.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m024",
+          "text": " Outlook, Forms and file sharing give them everything they need for a phishing run.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m025",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m026",
+          "text": "The good news: Microsoft sends its codes to your Gmail. That means you hold the key.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m027",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m028",
+          "text": "How to check if a Microsoft account uses your email",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m029",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m030",
+          "text": "Go to account.microsoft.com.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m031",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m032",
+          "text": "Type in your email address.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m033",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m034",
+          "text": "If it asks for a password, a Microsoft account exists for that email.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m035",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m036",
+          "text": "How to take back a Microsoft account you didn’t create",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m037",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m038",
+          "text": "Reset the password.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m039",
+          "text": " Tap Forgot password. Microsoft emails a code to your Gmail. Set a strong new password.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m040",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m041",
+          "text": "Clean up the security info.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m042",
+          "text": " Remove any phone number or backup email that isn’t yours.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m043",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m044",
+          "text": "Turn on two-step sign-in.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m045",
+          "text": " Use an authenticator app, so a password alone isn’t enough.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m046",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m047",
+          "text": "How to sign out of a Microsoft account everywhere",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m048",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m049",
+          "text": "Sign in at account.microsoft.com and open Security.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m050",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m051",
+          "text": "Choose Additional security options.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m052",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m053",
+          "text": "Scroll to Sign out everywhere and tap Sign out.",
+          "marks": []
+        }
+      ],
+      "listItem": "number",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m054",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m055",
+          "text": "Microsoft says this can take up to 24 hours. It does not sign out an Xbox console, so check that separately.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m056",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m057",
+          "text": "How to remove devices from a Microsoft account",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m058",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m059",
+          "text": "There’s no single button to remove every device. Do them one at a time:",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m060",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m061",
+          "text": "PCs:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m062",
+          "text": " at account.microsoft.com/devices, tap Remove device, tick the box, then Remove.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m063",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m064",
+          "text": "Phones:",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "m065",
+          "text": " at account.microsoft.com/devices/android-ios, tap Unlink.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m066",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m067",
+          "text": "How to check if your email has an Xbox account",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m068",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m069",
+          "text": "Sign in at xbox.com. If a gamertag shows on the profile, the account was used on Xbox.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m070",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m071",
+          "text": "Look at the devices page for any Xbox console.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m072",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m073",
+          "text": "Check the Order history page for games or Game Pass charges.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m074",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m075",
+          "text": "Search your email for Xbox or Microsoft receipts.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m076",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m077",
+          "text": "Watch out for the Microsoft support scam",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m078",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m079",
+          "text": "Microsoft says its support agents can’t send password reset links or change account details for you. So if someone calls, texts or emails claiming to be Microsoft and offers to fix your account, hang up. That’s the scam.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m080",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m081",
+          "text": "Quick checklist",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m082",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m083",
+          "text": "Check that the account exists",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m084",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m085",
+          "text": "Reset the password from your Gmail",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m086",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m087",
+          "text": "Remove phone numbers and emails that aren’t yours",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m088",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m089",
+          "text": "Turn on two-step sign-in",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m090",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m091",
+          "text": "Sign out everywhere",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m092",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m093",
+          "text": "Remove every device you don’t own",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m094",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m095",
+          "text": "Check Xbox",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m096",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m097",
+          "text": "Ignore anyone who calls claiming to be Microsoft",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "m098",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m099",
+          "text": "Need a hand?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m100",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m101",
+          "text": "If this feels like a lot, you don’t have to do it alone. Book a quick call and we’ll walk through it together.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m102",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m103",
+          "text": "Have a lovely day,",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m104",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m105",
+          "text": "Crystal",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "m106",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "m107",
+          "text": "Sources: Microsoft Support, “How to check if your email address is a Microsoft account,” “How to sign out of your Microsoft account everywhere,” “Manage devices used with your Microsoft account,” and “Check products or services where you used your Microsoft account.”",
+          "marks": [
+            "em"
+          ]
+        }
+      ]
+    }
+  ]
+}
